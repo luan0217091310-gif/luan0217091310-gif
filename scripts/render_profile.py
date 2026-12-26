@@ -62,7 +62,7 @@ class Face:
         return f'<path fill="{color}" d="{pen.getCommands()}"/>'
 
 
-BOLD, TEXT = Face("BeVietnamPro-SemiBold.ttf"), Face("BeVietnamPro-Medium.ttf")
+BOLD = Face("BeVietnamPro-SemiBold.ttf")
 
 
 @dataclass
