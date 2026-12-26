@@ -1,96 +1,102 @@
+<p>
+<a href="https://github.com/luan0217091310-gif?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg" />
-  <img src="./assets/profile/hero-light.svg" width="100%" alt="Phùng Hữu Luân, cạnh hai phím ok và thôi" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/hero-still.webp" />
+  <img src="./assets/3d/hero.webp" width="100%" alt="Bàn phím 3D: các phím Phùng Hữu Luân tự gõ, rồi phím ok lún xuống và sóng ánh sáng lan ra. Bên dưới là phím thôi." />
 </picture>
+</a>
+</p>
 
-Mình làm công cụ AI nói tiếng Việt, theo một nếp: **máy soạn sẵn, người bấm duyệt.** Hai phím ở trên là hai câu trả lời mà bot của mình chờ trước khi xoá một ghi nhớ. Phím cạnh mỗi dự án bên dưới cũng lấy từ chính dự án đó.
+Mình làm công cụ AI nói tiếng Việt, theo một nếp: **máy soạn sẵn, người bấm duyệt.** Mỗi phím dưới đây là một dự án, chữ in trên phím là nút có thật trong dự án đó.
 
-<h2>
-  <a href="https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-cuunan-dark.svg" />
-      <img src="./assets/profile/key-cuunan-light.svg" align="right" alt="Nút Phê duyệt 3 lệnh, mở mã nguồn dự án điều phối cứu nạn" />
-    </picture>
-  </a>
-  Điều phối cứu nạn cấp xã
-</h2>
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/rescue-still.webp" />
+  <img src="./assets/3d/rescue.webp" width="100%" alt="Phím Phê duyệt, bên trên là ngôi nhà giữa nước lũ và chiếc thuyền cứu hộ" />
+</picture>
+</a>
 
-Gom tin kêu cứu, gộp tin trùng, xếp mức khẩn rồi đề xuất đội nào đi đâu; người chỉ huy xã phê duyệt từng lệnh. Dự án dự thi HUIT SSIIC làm cùng nhóm, đang chạy trên dữ liệu mô phỏng. Mình làm phần xử lý tiếng Việt, che thông tin cá nhân và đo chất lượng.
+**Điều&nbsp;phối cứu&nbsp;nạn**<br />Gom tin kêu cứu, xếp mức khẩn, đề xuất đội nào đi đâu. Chỉ huy xã phê duyệt từng lệnh.
 
-Python, TypeScript. [Xem mã](https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an).
+[Xem&nbsp;mã](https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an)
 
-<h2>
-  <a href="https://stockai-studio.luan0017091310.workers.dev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-stockai-dark.svg" />
-      <img src="./assets/profile/key-stockai-light.svg" align="right" alt="Nút Duyệt &amp; Đăng, mở StockAI Studio" />
-    </picture>
-  </a>
-  StockAI Studio
-</h2>
+</td>
+<td width="33%" valign="top">
+<a href="https://stockai-studio.luan0017091310.workers.dev/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/stockai-still.webp" />
+  <img src="./assets/3d/stockai.webp" width="100%" alt="Phím Duyệt &amp; Đăng, bên trên là các cây nến chứng khoán đang chạy" />
+</picture>
+</a>
 
-Đọc tin chứng khoán, tính chỉ báo, viết kịch bản rồi dựng video dọc có MC ảo nói tiếng Việt. Dựng xong, video nằm chờ bạn xem lại rồi mới đăng.
+**StockAI&nbsp;Studio**<br />Đọc tin chứng khoán rồi dựng video dọc có MC ảo. Video nằm chờ bạn xem lại mới đăng.
 
-Python. [Chạy thử](https://stockai-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/StockAI-Studio).
+[Chạy&nbsp;thử](https://stockai-studio.luan0017091310.workers.dev/)&nbsp;hoặc [xem&nbsp;mã](https://github.com/luan0217091310-gif/StockAI-Studio)
 
-<h2>
-  <a href="https://github.com/luan0217091310-gif/bot-facebook-message">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-bekane-dark.svg" />
-      <img src="./assets/profile/key-bekane-light.svg" align="right" alt="Hai câu trả lời: ok, thôi, mở Bekane Bot" />
-    </picture>
-  </a>
-  Bekane Bot
-</h2>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/luan0217091310-gif/bot-facebook-message">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/bekane-still.webp" />
+  <img src="./assets/3d/bekane.webp" width="100%" alt="Phím ok, bên trên là chú robot nhìn quanh và chớp mắt" />
+</picture>
+</a>
 
-Trợ lý trên Telegram và Messenger: xem ảnh, nghe tin thoại, đọc PDF, nhắc lịch, trả lời có dẫn nguồn. Trên Telegram, chủ bot phải gõ `ok` thì bot mới xoá một ghi nhớ.
+**Bekane&nbsp;Bot**<br />Trợ lý Telegram và Messenger: xem ảnh, nghe tin thoại, nhắc lịch. Muốn xoá ghi nhớ phải hỏi chủ trước.
 
-TypeScript. Xem mã [bản đa kênh](https://github.com/luan0217091310-gif/bot-facebook-message) hoặc [bản Telegram](https://github.com/luan0217091310-gif/setup-bot-tele).
+Mã [đa kênh](https://github.com/luan0217091310-gif/bot-facebook-message)&nbsp;hoặc [Telegram](https://github.com/luan0217091310-gif/setup-bot-tele)
 
-<h2>
-  <a href="https://vocapiano-ai-studio.luan0017091310.workers.dev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-vocaverse-dark.svg" />
-      <img src="./assets/profile/key-vocaverse-light.svg" align="right" alt="Nút Nghe câu mẫu, mở VocaVerse" />
-    </picture>
-  </a>
-  VocaVerse
-</h2>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://vocapiano-ai-studio.luan0017091310.workers.dev/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/vocaverse-still.webp" />
+  <img src="./assets/3d/vocaverse.webp" width="100%" alt="Phím Nghe câu mẫu, bên trên là cây đàn nhỏ tự chơi và nốt nhạc nhảy theo" />
+</picture>
+</a>
 
-Phòng tập piano và sáo trúc ngay trên trình duyệt. Micro nghe bạn chơi rồi chỉ ra nốt sai, nhịp lệch; âm thanh được xử lý trên máy bạn.
+**VocaVerse**<br />Tập piano và sáo trúc trên trình duyệt. Micro nghe bạn chơi rồi chỉ ra nốt sai, nhịp lệch.
 
-JavaScript, TypeScript. [Tập thử](https://vocapiano-ai-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/vocapiano-ai-studio).
+[Tập&nbsp;thử](https://vocapiano-ai-studio.luan0017091310.workers.dev/)&nbsp;hoặc [xem&nbsp;mã](https://github.com/luan0217091310-gif/vocapiano-ai-studio)
 
-<h2>
-  <a href="https://memebooth-studio.luan0017091310.workers.dev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-memebooth-dark.svg" />
-      <img src="./assets/profile/key-memebooth-light.svg" align="right" alt="Nút Bắt đầu, mở MemeBooth Studio" />
-    </picture>
-  </a>
-  MemeBooth Studio
-</h2>
+</td>
+<td width="33%" valign="top">
+<a href="https://memebooth-studio.luan0017091310.workers.dev/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/memebooth-still.webp" />
+  <img src="./assets/3d/memebooth.webp" width="100%" alt="Phím Bắt đầu, bên trên là máy ảnh chớp đèn và nhả ra tấm hình mặt cười" />
+</picture>
+</a>
 
-Phòng chụp ảnh điều khiển bằng tay và khuôn mặt: vẽ trên không, thả meme, giữ ảnh trong sổ lật trang. Camera chỉ xử lý trên máy bạn.
+**MemeBooth Studio**<br />Chụp ảnh bằng cử chỉ tay và nét mặt: vẽ trên không, thả meme. Camera chỉ xử lý trên máy bạn.
 
-TypeScript. [Chụp thử](https://memebooth-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/MemeBooth-Studio).
+[Chụp&nbsp;thử](https://memebooth-studio.luan0017091310.workers.dev/)&nbsp;hoặc [xem&nbsp;mã](https://github.com/luan0217091310-gif/MemeBooth-Studio)
 
-<h2>
-  <a href="https://bai-cung-huu-luan.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-danhbai-dark.svg" />
-      <img src="./assets/profile/key-danhbai-light.svg" align="right" alt="Hai nút: Bỏ lượt, Đánh, mở Đánh bài cùng Hữu Luân" />
-    </picture>
-  </a>
-  Đánh bài cùng Hữu Luân
-</h2>
+</td>
+<td width="33%" valign="top">
+<a href="https://bai-cung-huu-luan.vercel.app/">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/3d/danhbai-still.webp" />
+  <img src="./assets/3d/danhbai.webp" width="100%" alt="Phím Đánh, bên trên là ba lá bài xoè ra, lá hai cơ nhô lên" />
+</picture>
+</a>
 
-Tiến lên miền Nam có huấn luyện viên gợi ý ba nước đi kèm tỉ lệ thắng ước lượng, còn đánh lá nào là do bạn. Chỉ chơi bằng vàng ảo.
+**Đánh&nbsp;bài cùng&nbsp;Luân**<br />Tiến lên miền Nam có huấn luyện viên gợi ý ba nước đi. Đánh lá nào là do bạn, chỉ dùng vàng ảo.
 
-TypeScript. [Chơi thử](https://bai-cung-huu-luan.vercel.app/) hoặc [xem mã](https://github.com/luan0217091310-gif/gi-i-tr-).
+[Chơi&nbsp;thử](https://bai-cung-huu-luan.vercel.app/)&nbsp;hoặc [xem&nbsp;mã](https://github.com/luan0217091310-gif/gi-i-tr-)
 
-## Đồ án nhóm
+</td>
+</tr>
+</table>
 
-- [**SaigonBite**](https://github.com/luan0217091310-gif/final-congnghephanmem): web đặt món từ các bếp trong thành phố, ASP.NET MVC. Mình làm phần đặt hàng, tính giá và thanh toán thử nghiệm. [Chạy thử](https://saigonbite-g2-aee1.azurewebsites.net/)
+### Làm cùng nhóm
+
+- [**Điều phối cứu nạn**](https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an): dự án dự thi HUIT SSIIC, đang chạy trên dữ liệu mô phỏng. Mình làm phần xử lý tiếng Việt, che thông tin cá nhân và đo chất lượng.
+- [**SaigonBite**](https://github.com/luan0217091310-gif/final-congnghephanmem): web đặt món từ các bếp trong thành phố. Mình làm phần đặt hàng, tính giá và thanh toán thử nghiệm. [Chạy thử](https://saigonbite-g2-aee1.azurewebsites.net/)
 - [**MyMiniCloud**](https://github.com/luan0217091310-gif/CLoud-tdtu): mô phỏng một nền tảng đám mây thu nhỏ bằng Docker. Mình là nhóm trưởng, lo hạ tầng, cổng API và đưa lên AWS.
-- [**Note App**](https://github.com/luan0217091310-gif/note-app-final): ghi chú nhiều người cùng sửa một lúc, có chế độ ngoại tuyến, Laravel. [Chạy thử](http://note-app-final.lovestoblog.com)
+- [**Note App**](https://github.com/luan0217091310-gif/note-app-final): ghi chú nhiều người cùng sửa một lúc, có chế độ ngoại tuyến. [Chạy thử](http://note-app-final.lovestoblog.com)

@@ -1,36 +1,36 @@
 # Thiết kế trang hồ sơ
 
-**Ý tưởng:** máy soạn sẵn, người bấm duyệt. Đây là điểm chung thật của các dự án, nên trang chỉ có một luật hình thức: *cái gì có hình phím là phần của người, còn lại là phần của máy.*
+**Ý tưởng:** máy soạn sẵn, người bấm duyệt, kể bằng một bàn phím cơ 3D.
 
-**Nét nhận diện:** hai phím `ok` và `thôi`, lấy từ bước xác nhận của Bekane Bot trên Telegram.
+**Nét nhận diện:** các phím PHÙNG HỮU LUÂN tự gõ (phần của máy), dừng lại chờ, rồi phím `ok` lún xuống (phần của người) và sóng ánh sáng lan khắp bàn phím. Bên dưới, mỗi dự án là một phím sưu tầm có cảnh nhỏ bên trên.
 
 ## Luật
 
-- Nhãn trên phím phải có thật trong dự án. Đổi nhãn trong sản phẩm thì đổi ở đây.
-- Một màu nhấn: màu nước trong ảnh đại diện, `#85d2df` cho nền tối và `#0b6b7a` cho nền sáng.
-- Chữ mô tả là Markdown thường. Ảnh chỉ dùng cho tên ở đầu trang và các phím.
-- Một chuyển động: phím `ok` lún xuống một lần khi mở trang, tắt khi máy đặt giảm chuyển động.
-- Không thêm huy hiệu công nghệ, thẻ thống kê hay lịch đóng góp: GitHub đã hiện lịch ngay bên dưới.
+- Chữ in trên phím phải là nút có thật trong dự án. Đổi nhãn trong sản phẩm thì đổi ở đây.
+- Màu lấy từ ảnh đại diện: nước `#4fc3d4`, đáy sâu `#0b4d5b`, phím kem `#efe7d6`, cá vàng `#f2bd3f`, san hô `#e0664a`. Bảng màu nằm trong `studio/src/kit.js`.
+- Dấu tiếng Việt (Ù, Ữ, Â) phải nằm trọn trên mặt phím. Đổi cỡ chữ thì xem lại ảnh.
+- Tổng ảnh động dưới 7 MB. Mỗi ảnh động có một ảnh tĩnh cho người đặt giảm chuyển động.
+- Bảng ba cột. Trên điện thoại bảng cuộn ngang, cột thứ ba phải ló ra để người xem biết còn nữa.
 
 | Phím | Nguồn |
 | --- | --- |
-| `Phê duyệt 3 lệnh` | HUIT-SSIIIC-2027, `web/src/components/console/dispatch-view.tsx` (số lệnh thay đổi theo lựa chọn) |
+| `Phê duyệt` | HUIT-SSIIIC-2027, `web/src/components/console/dispatch-view.tsx` |
 | `Duyệt & Đăng` | StockAI-Studio, `demo/assets/app.js` |
 | `ok`, `thôi` | setup-bot-tele, `src/core/dispatcher.ts` |
 | `Nghe câu mẫu` | VocaVerse, trang chủ |
 | `Bắt đầu` | MemeBooth-Studio, trang chủ |
-| `Bỏ lượt`, `Đánh` | gi-i-tr-, `src/ui/components/ActionBar.tsx` |
+| `Đánh` | gi-i-tr-, `src/ui/components/ActionBar.tsx` |
 
-## Vì sao mỗi ảnh chỉ có bản sáng và bản tối
+## Dựng lại ảnh
 
-Khi người xem cố định GitHub ở nền tối, script của GitHub thay toàn bộ `media` của các `<source>` tối, kể cả điều kiện chiều rộng. Bản riêng cho điện thoại vì thế sẽ hiện nhầm trên máy tính. README co từ khoảng 846 px xuống 308 px, nên ảnh đầu trang chỉ chứa chữ lớn, còn phím giữ cỡ cố định.
-
-## Sửa
-
-Thêm hoặc đổi phím trong `KEYS` của `scripts/render_profile.py`, rồi chạy:
+Cần Node, uv và Google Chrome. GitHub không chạy JavaScript trong README, nên cảnh được dựng bằng three.js rồi kết xuất thành WebP động.
 
 ```sh
-uv run scripts/render_profile.py
+cd studio && npm install
+node render.mjs hero --at 0,72 --out frames/test   # xem thử vài khung
+node render.mjs hero --samples 20                  # cả vòng lặp; thêm --shard 0/4 … 3/4 để chạy song song
+node render.mjs rescue --width 600 --samples 18    # rescue, stockai, bekane, vocaverse, memebooth, danhbai
+cd .. && uv run studio/encode.py                   # hoặc kèm tên cảnh
 ```
 
-Phông Be Vietnam Pro (giấy phép OFL, xem `fonts/OFL.txt`) được đổi thành nét vẽ để dấu tiếng Việt giống nhau trên mọi máy.
+Cảnh nằm trong `studio/src/hero.js` và `studio/src/minis.js`. Phông Be Vietnam Pro dùng giấy phép OFL (`fonts/OFL.txt`).
