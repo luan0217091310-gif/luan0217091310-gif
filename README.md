@@ -1,73 +1,96 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/lab/hero-mobile-still.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/lab/hero-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/hero-still.svg" />
-  <img src="./assets/lab/hero.svg" width="100%" alt="Phùng Hữu Luân — Midnight Lab. Góc làm việc ban đêm với robot nhỏ, màn hình code và những nốt nhạc chuyển động." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg" />
+  <img src="./assets/profile/hero-light.svg" width="100%" alt="Phùng Hữu Luân, cạnh hai phím ok và thôi" />
 </picture>
 
-<p align="center">
-  <a href="#selected-builds">GÓC CHẾ TẠO</a> &nbsp; / &nbsp;
-  <a href="#build-rhythm">NHỊP XÂY DỰNG</a> &nbsp; / &nbsp;
-  <a href="#behind-the-scenes">SAU MÀN HÌNH</a>
-</p>
+Mình làm công cụ AI nói tiếng Việt, theo một nếp: **máy soạn sẵn, người bấm duyệt.** Hai phím ở trên là hai câu trả lời mà bot của mình chờ trước khi xoá một ghi nhớ. Phím cạnh mỗi dự án bên dưới cũng lấy từ chính dự án đó.
 
-Mình là **Phùng Hữu Luân**. Mình học bằng cách xây dựng: từ một ứng dụng ghi chú giúp giữ lại ý tưởng, đến thử nghiệm đưa C++ vào trình duyệt. Gần đây, mình còn tò mò về những gì **AI có thể làm cùng âm nhạc**.
+<h2>
+  <a href="https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-cuunan-dark.svg" />
+      <img src="./assets/profile/key-cuunan-light.svg" align="right" alt="Nút Phê duyệt 3 lệnh, mở mã nguồn dự án điều phối cứu nạn" />
+    </picture>
+  </a>
+  Điều phối cứu nạn cấp xã
+</h2>
 
-## Selected builds
+Gom tin kêu cứu, gộp tin trùng, xếp mức khẩn rồi đề xuất đội nào đi đâu; người chỉ huy xã phê duyệt từng lệnh. Dự án dự thi HUIT SSIIC làm cùng nhóm, đang chạy trên dữ liệu mô phỏng. Mình làm phần xử lý tiếng Việt, che thông tin cá nhân và đo chất lượng.
 
-Ba hướng khám phá, mỗi hướng một chút cá tính. **Bấm vào từng thẻ để xem dự án.**
+Python, TypeScript. [Xem mã](https://github.com/bminhnemhoi/HUIT-SSIIIC-2027/tree/feat/khung-du-an).
 
-<a href="https://github.com/luan0217091310-gif/note-app-final">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/lab/note-mobile-still.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/lab/note-mobile.svg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/note-still.svg" />
-    <img src="./assets/lab/note.svg" width="100%" alt="Note App — ứng dụng ghi chú Laravel, cộng tác thời gian thực, hỗ trợ ngoại tuyến. Mở repository." />
-  </picture>
-</a>
+<h2>
+  <a href="https://stockai-studio.luan0017091310.workers.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-stockai-dark.svg" />
+      <img src="./assets/profile/key-stockai-light.svg" align="right" alt="Nút Duyệt &amp; Đăng, mở StockAI Studio" />
+    </picture>
+  </a>
+  StockAI Studio
+</h2>
 
-<p>
-  <a href="https://github.com/luan0217091310-gif/WebAssembly"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/wasm-still.svg" /><img src="./assets/lab/wasm.svg" width="410" alt="WebAssembly — thử nghiệm xử lý ảnh với JavaScript và C++ ngay trên trình duyệt. Mở repository." /></picture></a>
-  <a href="https://github.com/luan0217091310-gif/vocapiano-ai-studio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/music-still.svg" /><img src="./assets/lab/music.svg" width="410" alt="VocaPiano AI — ý tưởng nghiên cứu AI hỗ trợ học thanh nhạc và piano, đang ở giai đoạn đề xuất. Mở repository." /></picture></a>
-</p>
+Đọc tin chứng khoán, tính chỉ báo, viết kịch bản rồi dựng video dọc có MC ảo nói tiếng Việt. Dựng xong, video nằm chờ bạn xem lại rồi mới đăng.
 
-[Khám phá tất cả repository ↗](https://github.com/luan0217091310-gif?tab=repositories)
+Python. [Chạy thử](https://stockai-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/StockAI-Studio).
 
-## Build rhythm
+<h2>
+  <a href="https://github.com/luan0217091310-gif/bot-facebook-message">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-bekane-dark.svg" />
+      <img src="./assets/profile/key-bekane-light.svg" align="right" alt="Hai câu trả lời: ok, thôi, mở Bekane Bot" />
+    </picture>
+  </a>
+  Bekane Bot
+</h2>
 
-Lịch đóng góp của mình, viết lại thành một bản nhạc nhỏ. **Mỗi cột là một tuần**, chiều cao thể hiện số đóng góp trên lịch công khai; vạch sáng chạy qua như kim phát nhạc.
+Trợ lý trên Telegram và Messenger: xem ảnh, nghe tin thoại, đọc PDF, nhắc lịch, trả lời có dẫn nguồn. Trên Telegram, chủ bot phải gõ `ok` thì bot mới xoá một ghi nhớ.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/lab/pulse-mobile-still.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/lab/pulse-mobile.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/pulse-still.svg" />
-  <img src="./assets/lab/pulse.svg" width="100%" alt="Nhịp hoạt động GitHub: tổng đóng góp trong năm, số ngày hoạt động, số repository công khai và biểu đồ theo tuần. Tự cập nhật mỗi ngày." />
-</picture>
+TypeScript. Xem mã [bản đa kênh](https://github.com/luan0217091310-gif/bot-facebook-message) hoặc [bản Telegram](https://github.com/luan0217091310-gif/setup-bot-tele).
 
-## Behind the scenes
+<h2>
+  <a href="https://vocapiano-ai-studio.luan0017091310.workers.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-vocaverse-dark.svg" />
+      <img src="./assets/profile/key-vocaverse-light.svg" align="right" alt="Nút Nghe câu mẫu, mở VocaVerse" />
+    </picture>
+  </a>
+  VocaVerse
+</h2>
 
-<details open>
-<summary><b>🧰 Mở ngăn kéo công nghệ</b></summary>
+Phòng tập piano và sáo trúc ngay trên trình duyệt. Micro nghe bạn chơi rồi chỉ ra nốt sai, nhịp lệch; âm thanh được xử lý trên máy bạn.
 
-| Trong ngăn kéo | Mình dùng để làm gì? |
-| --- | --- |
-| **PHP · Laravel · MySQL** | Xây dựng ứng dụng web, quản lý dữ liệu và cộng tác thời gian thực. |
-| **JavaScript · HTML · CSS · Bootstrap** | Làm giao diện và các tương tác trên trình duyệt. |
-| **C++ · WebAssembly** | Thử nghiệm xử lý ảnh và so sánh hiệu năng thực thi. |
+JavaScript, TypeScript. [Tập thử](https://vocapiano-ai-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/vocapiano-ai-studio).
 
-</details>
+<h2>
+  <a href="https://memebooth-studio.luan0017091310.workers.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-memebooth-dark.svg" />
+      <img src="./assets/profile/key-memebooth-light.svg" align="right" alt="Nút Bắt đầu, mở MemeBooth Studio" />
+    </picture>
+  </a>
+  MemeBooth Studio
+</h2>
 
-<details>
-<summary><b>🎹 Một hướng khám phá khác: code × âm nhạc</b></summary>
+Phòng chụp ảnh điều khiển bằng tay và khuôn mặt: vẽ trên không, thả meme, giữ ảnh trong sổ lật trang. Camera chỉ xử lý trên máy bạn.
 
-**VocaPiano AI** bắt đầu từ một câu hỏi: liệu một bản thu có thể trở thành hướng dẫn học hát và piano trực quan?
+TypeScript. [Chụp thử](https://memebooth-studio.luan0017091310.workers.dev/) hoặc [xem mã](https://github.com/luan0217091310-gif/MemeBooth-Studio).
 
-Mình đang tìm hiểu bài toán tách âm thanh, nhận diện cao độ và chuyển nốt nhạc thành hình ảnh. Đây là **ý tưởng nghiên cứu đang được đề xuất**; tài liệu và hướng triển khai nằm trong [repository VocaPiano AI](https://github.com/luan0217091310-gif/vocapiano-ai-studio).
+<h2>
+  <a href="https://bai-cung-huu-luan.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/key-danhbai-dark.svg" />
+      <img src="./assets/profile/key-danhbai-light.svg" align="right" alt="Hai nút: Bỏ lượt, Đánh, mở Đánh bài cùng Hữu Luân" />
+    </picture>
+  </a>
+  Đánh bài cùng Hữu Luân
+</h2>
 
-</details>
+Tiến lên miền Nam có huấn luyện viên gợi ý ba nước đi kèm tỉ lệ thắng ước lượng, còn đánh lá nào là do bạn. Chỉ chơi bằng vàng ảo.
 
-<br />
+TypeScript. [Chơi thử](https://bai-cung-huu-luan.vercel.app/) hoặc [xem mã](https://github.com/luan0217091310-gif/gi-i-tr-).
 
-<a href="https://github.com/luan0217091310-gif?tab=repositories">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lab/footer-still.svg" /><img src="./assets/lab/footer.svg" width="100%" alt="Hẹn gặp ở lần commit tiếp theo. Khám phá các repository của Luân." /></picture>
-</a>
+## Đồ án nhóm
+
+- [**SaigonBite**](https://github.com/luan0217091310-gif/final-congnghephanmem): web đặt món từ các bếp trong thành phố, ASP.NET MVC. Mình làm phần đặt hàng, tính giá và thanh toán thử nghiệm. [Chạy thử](https://saigonbite-g2-aee1.azurewebsites.net/)
+- [**MyMiniCloud**](https://github.com/luan0217091310-gif/CLoud-tdtu): mô phỏng một nền tảng đám mây thu nhỏ bằng Docker. Mình là nhóm trưởng, lo hạ tầng, cổng API và đưa lên AWS.
+- [**Note App**](https://github.com/luan0217091310-gif/note-app-final): ghi chú nhiều người cùng sửa một lúc, có chế độ ngoại tuyến, Laravel. [Chạy thử](http://note-app-final.lovestoblog.com)
